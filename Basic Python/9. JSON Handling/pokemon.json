@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Charmander",
+        "type": "Fire",
+        "level": 8,
+        "weight_kg": 8.5,
+        "is_shiny": true,
+        "held_item": "Charcoal"
+    },
+    {
+        "name": "pikachu",
+        "type": "electric",
+        "level": 12,
+        "weight_kg": 6.0,
+        "is_shiny": false,
+        "held_item": "light ball"
+    }
+]
